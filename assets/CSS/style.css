@@ -1,0 +1,828 @@
+body::-webkit-scrollbar{
+ background-color: #62678d;
+}
+body::-webkit-scrollbar-thumb{
+  background-color: #fff800;
+  border-radius: 10px;
+}
+* {
+  background-color: #070a25;
+}
+
+.a1 {
+  background-color: #fff800;
+  color: #595c5e;
+  text-decoration: none;
+  font-family: Tahoma;
+  border-radius: 2rem;
+  padding: 1rem;
+  font-size: 2rem;
+  transition: all 1s ease;
+}
+.a2 {
+  background-color: #fff800;
+  color: #595c5e;
+  text-decoration: none;
+  font-family: Tahoma;
+  border-radius: 2rem;
+  padding: 1rem;
+  font-size: 2rem;
+  transition: all 1s ease;
+}
+
+.a3 {
+  background-color: #fff800;
+  color: #595c5e;
+  text-decoration: none;
+  font-family: Tahoma;
+  border-radius: 2rem;
+  padding: 1rem;
+  font-size: 2rem;
+  transition: all 1s ease;
+}
+
+.a4 {
+  background-color: #fff800;
+  color: #595c5e;
+  text-decoration: none;
+  font-family: Tahoma;
+  border-radius: 2rem;
+  padding: 1rem;
+  font-size: 2rem;
+  transition: all 1s ease;
+}
+.a1:hover {
+  background-image: url(../img/download.jpg);
+  color: #fff800;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0px 4px 10px #fff800;
+}
+
+.a2:hover {
+  background-image: url(../img/4.jpg);
+  color: #fff800;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0px 4px 10px #fff800;
+}
+.a3:hover {
+  background-image: url(../img/2.jpg);
+  color: #fff800;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0px 4px 10px #fff800;
+}
+
+.a4:hover {
+  background-image: url(../img/3.jpg);
+  color: #fff800;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0px 4px 10px #fff800;
+}
+.F_1 {
+  color: #fff800;
+  background-color: #595c5e;
+  font-size: 25px;
+  font-family: Tahoma;
+  padding: 10px;
+  text-align: center;
+  direction: rtl;
+  border-radius: 50px;
+}
+.head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+  padding-right: 8rem;
+}
+
+.img_1 {
+  width: 13rem;
+}
+
+.img_2 {
+  display: block;
+  width: 70%;
+  margin: 0 auto;
+  border-radius: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- لوگوهای پخش‌شده ---------- */
+.main {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-top: 4rem;
+}
+
+.bat {
+  position: absolute;
+  background-color: transparent;
+  z-index: 0;
+  animation: wobble 4s ease-in-out infinite;
+}
+
+/* لق زدن: چرخش + کمی بالا و پایین */
+@keyframes wobble {
+  0% {
+    transform: rotate(var(--r)) translateY(0);
+  }
+  25% {
+    transform: rotate(calc(var(--r) + 8deg)) translateY(-10px);
+  }
+  50% {
+    transform: rotate(var(--r)) translateY(0);
+  }
+  75% {
+    transform: rotate(calc(var(--r) - 8deg)) translateY(10px);
+  }
+  100% {
+    transform: rotate(var(--r)) translateY(0);
+  }
+}
+
+/* سمت چپ */
+.l1 {
+  top: 3%;
+  left: 3%;
+  width: 6.5rem;
+  --r: 25deg;
+  animation-delay: 0s;
+}
+.l2 {
+  top: 28%;
+  left: 1%;
+  width: 4.5rem;
+  --r: -15deg;
+  animation-delay: -1s;
+}
+.l3 {
+  top: 38%;
+  left: 7%;
+  width: 9rem;
+  --r: -20deg;
+  animation-delay: -2s;
+}
+.l4 {
+  top: 68%;
+  left: -1%;
+  width: 7rem;
+  --r: 35deg;
+  animation-delay: -3s;
+}
+.l5 {
+  top: 88%;
+  left: 6%;
+  width: 6.5rem;
+  --r: -10deg;
+  animation-delay: -1.5s;
+}
+
+/* سمت راست */
+.r1 {
+  top: 4%;
+  right: 6%;
+  width: 4.5rem;
+  --r: 10deg;
+  animation-delay: -0.5s;
+}
+.r2 {
+  top: 16%;
+  right: 1%;
+  width: 11rem;
+  --r: -10deg;
+  animation-delay: -2.5s;
+}
+.r3 {
+  top: 52%;
+  right: 1%;
+  width: 8.5rem;
+  --r: 20deg;
+  animation-delay: -3.5s;
+}
+.r4 {
+  top: 78%;
+  right: 6%;
+  width: 4.5rem;
+  --r: -25deg;
+  animation-delay: -1.2s;
+}
+.r5 {
+  top: 88%;
+  right: 2%;
+  width: 9rem;
+  --r: -5deg;
+  animation-delay: -2.2s;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10rem;
+  flex-wrap: wrap;
+}
+.M1 {
+  width: 300px;
+  text-align: center;
+}
+
+.img_M1 {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.P_1 {
+  font-family: "Komika Axis";
+  font-size: 30px;
+  margin-left: 10px;
+  color: #fff800;
+  text-align: center;
+  padding: 5px;
+  border-radius: 8rem;
+}
+
+.P_2 {
+  color: #fff800;
+  font-family: "Komika Axis";
+  font-size: 30px;
+  padding-left: 35px;
+}
+
+.P_3 {
+  color: #fff800;
+  font-family: "Komika Axis";
+  font-size: 28px;
+  margin-right: 30px;
+}
+@font-face {
+  font-family: "Komika Axis";
+  src: url("/MAHSOLAT/asets/font/KOMIKAX_.ttf");
+}
+
+.B_Num1 {
+  background-color: #595c5e;
+  color: #fff800;
+  font-family: "Komika Axis";
+  font-size: 45px;
+  border-radius: 20px;
+  padding: 20px;
+  width: 27vh;
+  transition: all 0.3s ease;
+}
+@font-face {
+  font-family: "Komika Axis";
+  src: url("/MAHSOLAT/asets/font/KOMIKAX_.ttf");
+}
+
+.B_Num1:hover {
+  background-color: #fff800;
+  color: black;
+}
+.img_M2 {
+  width: 30vh;
+  border-radius: 5vh;
+}
+
+.img_M3 {
+  width: 26vh;
+  border-radius: 5vh;
+}
+iframe {
+  width: 80rem;
+  height: 35rem;
+  margin-left: 20rem;
+  border-radius: 30px;
+  border: yellow solid 4px;
+  transition: all 0.3s ease;
+}
+
+iframe:hover {
+  box-shadow: 7px 7px 10px #fff800;
+}
+
+.a_animat1 {
+  color: #fff800;
+  text-decoration: none;
+  margin-top: 10px;
+  font-family: Tahoma;
+  padding-left: 10px;
+  border-radius: 200rem;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+.a_animat1:hover {
+  color: white;
+}
+
+.a_animat2 {
+  color: #fff800;
+  text-decoration: none;
+  margin-top: 10px;
+  font-family: Tahoma;
+  padding-left: 10px;
+  border-radius: 200rem;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+.a_animat2:hover {
+  color: white;
+}
+.a_animat3 {
+  color: #fff800;
+  text-decoration: none;
+  margin-top: 10px;
+  font-family: Tahoma;
+  padding-left: 10px;
+  border-radius: 200rem;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+.a_animat3:hover {
+  color: white;
+}
+.a_animat4 {
+  color: #fff800;
+  text-decoration: none;
+  margin-top: 10px;
+  font-family: Tahoma;
+  padding-left: 20px;
+  border-radius: 200rem;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+.a_animat4:hover {
+  color: white;
+}
+.P_about1 {
+  font-family: Tahoma;
+  color: #fff800;
+  font-size: 20px;
+  text-align: center;
+  background-color: #2f3665;
+  border-radius: 10px;
+  width: 95rem;
+  margin-left: 20vh;
+  padding: 4px;
+  direction: rtl;
+}
+
+.title_about {
+  font-family: "Komika Axis";
+  color: #fff800;
+  font-size: 4vh;
+  margin-left: 50rem;
+}
+
+@font-face {
+  font-family: "Komika Axis";
+  src: url("/MAHSOLAT/asets/font/KOMIKAX_.ttf");
+}
+
+.type {
+  color: #fff800;
+  text-align: center;
+  direction: rtl;
+  font-family: Tahoma;
+  font-size: 25px;
+  margin: 10px;
+  margin-bottom: 30px;
+  line-height: 2;
+  background-color: #595c5e;
+  border-radius: 10px;
+}
+.img_im1 {
+  width: 30rem;
+  margin: 8rem;
+  border-radius: 10px;
+}
+.img_im2 {
+  width: 30rem;
+  margin-bottom: 17rem;
+  border-radius: 10px;
+}
+
+.img_im3 {
+  width: 30rem;
+  margin-bottom: 17rem;
+  border-radius: 10px;
+}
+
+.img_im4 {
+  width: 30rem;
+  border-radius: 10px;
+  margin-left: 8rem;
+}
+
+.img_im5 {
+  width: 40rem;
+  margin-bottom: 16rem;
+  border-radius: 10px;
+}
+
+.img_im6 {
+  width: 25rem;
+  border-radius: 10px;
+  margin-bottom: 8rem;
+}
+.img_im7 {
+  width: 40rem;
+  border-radius: 10px;
+  margin-left: 8rem;
+  margin-top: 6rem;
+}
+
+.img_im8 {
+  width: 40rem;
+  margin-bottom: 9rem;
+  margin-left: 1rem;
+  border-radius: 10px;
+}
+
+.img_im9 {
+  width: 34rem;
+  margin-bottom: 14rem;
+  margin-top: 1rem;
+}
+
+/* ............................... */
+
+/* ===================== Responsive ===================== */
+
+/* تبلت */
+@media (max-width: 1200px) {
+  .head {
+    gap: 2.5rem;
+    padding-right: 1rem;
+  }
+
+  nav {
+    gap: 3rem;
+  }
+
+  .img_1 {
+    width: 10rem;
+  }
+
+  .img_2 {
+    width: 85%;
+  }
+
+  iframe {
+    width: 90%;
+    height: 28rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+
+  .P_about1 {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .title_about {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .M1 {
+    width: 240px;
+  }
+
+  .img_M1 {
+    height: 240px;
+  }
+
+  .B_Num1 {
+    font-size: 32px;
+    width: auto;
+    min-width: 140px;
+    padding: 12px 22px;
+  }
+
+  /* تنظیم لوگوهای خفاشی */
+  .l1 {
+    width: 5rem;
+  }
+  .l2 {
+    width: 3.5rem;
+  }
+  .l3 {
+    width: 7rem;
+  }
+  .l4 {
+    width: 5.5rem;
+  }
+  .l5 {
+    width: 5rem;
+  }
+
+  .r1 {
+    width: 3.5rem;
+  }
+  .r2 {
+    width: 8.5rem;
+  }
+  .r3 {
+    width: 6.5rem;
+  }
+  .r4 {
+    width: 3.5rem;
+  }
+  .r5 {
+    width: 7rem;
+  }
+}
+
+/* موبایل */
+@media (max-width: 768px) {
+  .head {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-right: 0;
+    padding: 1rem 0.5rem;
+  }
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .a1,
+  .a2,
+  .a3,
+  .a4 {
+    font-size: 1.1rem;
+    padding: 0.6rem 1.1rem;
+  }
+
+  .img_1 {
+    width: 7rem;
+  }
+
+  .img_2 {
+    width: 92%;
+  }
+
+  .main {
+    margin-top: 1.5rem;
+  }
+
+  .M1 {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .img_M1 {
+    height: 200px;
+  }
+
+  .P_1,
+  .P_2,
+  .P_3 {
+    font-size: 20px;
+  }
+
+  /* قیمت‌ها - ظاهر بهتر و جمع‌وجور */
+  .B_Num1 {
+    font-size: 22px;
+    width: auto;
+    min-width: 120px;
+    padding: 10px 20px;
+    border-radius: 16px;
+    display: inline-block;
+    text-align: center;
+  }
+
+  iframe {
+    width: 95%;
+    height: 16rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .P_about1 {
+    width: 94%;
+    font-size: 15px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .title_about {
+    font-size: 2.8vh;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .type {
+    font-size: 16px;
+  }
+
+  .img_im1,
+  .img_im2,
+  .img_im3,
+  .img_im4,
+  .img_im5,
+  .img_im6,
+  .img_im7,
+  .img_im8,
+  .img_im9 {
+    width: 90% !important;
+    max-width: 300px;
+    margin: 1.2rem auto !important;
+    display: block;
+  }
+
+  .a_animat1,
+  .a_animat2,
+  .a_animat3,
+  .a_animat4 {
+    font-size: 1.2rem;
+  }
+
+  /* لوگوهای خفاشی روی موبایل */
+  .l1 {
+    top: 4%;
+    left: 1%;
+    width: 3.8rem;
+  }
+  .l2 {
+    top: 26%;
+    left: 0%;
+    width: 2.8rem;
+  }
+  .l3 {
+    top: 40%;
+    left: 3%;
+    width: 5rem;
+  }
+  .l4 {
+    top: 68%;
+    left: -2%;
+    width: 4rem;
+  }
+  .l5 {
+    top: 86%;
+    left: 2%;
+    width: 3.8rem;
+  }
+
+  .r1 {
+    top: 5%;
+    right: 2%;
+    width: 2.8rem;
+  }
+  .r2 {
+    top: 18%;
+    right: 0%;
+    width: 6rem;
+  }
+  .r3 {
+    top: 50%;
+    right: 0%;
+    width: 4.8rem;
+  }
+  .r4 {
+    top: 76%;
+    right: 2%;
+    width: 2.8rem;
+  }
+  .r5 {
+    top: 86%;
+    right: 0%;
+    width: 5rem;
+  }
+}
+
+/* موبایل خیلی کوچک */
+@media (max-width: 480px) {
+  .head {
+    gap: 0.6rem;
+  }
+
+  nav {
+    gap: 0.5rem;
+  }
+
+  .a1,
+  .a2,
+  .a3,
+  .a4 {
+    font-size: 0.95rem;
+    padding: 0.5rem 0.9rem;
+  }
+
+  .img_1 {
+    width: 5.5rem;
+  }
+
+  .F_1 {
+    font-size: 16px;
+  }
+
+  .P_1,
+  .P_2,
+  .P_3 {
+    font-size: 17px;
+  }
+
+  /* قیمت روی گوشی‌های کوچک */
+  .B_Num1 {
+    font-size: 18px;
+    min-width: 100px;
+    padding: 8px 16px;
+    border-radius: 14px;
+  }
+
+  iframe {
+    height: 13rem;
+  }
+
+  .P_about1 {
+    font-size: 13px;
+  }
+
+  .title_about {
+    font-size: 2.3vh;
+  }
+
+  .type {
+    font-size: 14px;
+  }
+
+  .a_animat1,
+  .a_animat2,
+  .a_animat3,
+  .a_animat4 {
+    font-size: 1.05rem;
+  }
+
+  /* لوگوهای خفاشی روی گوشی‌های خیلی کوچک */
+  .l1 {
+    width: 3rem;
+    left: 0%;
+  }
+  .l2 {
+    width: 2.3rem;
+  }
+  .l3 {
+    width: 4rem;
+    left: 1%;
+  }
+  .l4 {
+    width: 3.2rem;
+    left: -3%;
+  }
+  .l5 {
+    width: 3rem;
+  }
+
+  .r1 {
+    width: 2.3rem;
+  }
+  .r2 {
+    width: 4.8rem;
+    right: -1%;
+  }
+  .r3 {
+    width: 3.8rem;
+  }
+  .r4 {
+    width: 2.3rem;
+  }
+  .r5 {
+    width: 4rem;
+    right: -1%;
+  }
+}
